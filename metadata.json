@@ -1,0 +1,6 @@
+{
+  "name": "FESTIVA 2027",
+  "description": "A Season of Magic, Joy and New Beginnings — an interactive Christmas and New Year 2027 celebration website crafted for YoungTech Crew.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
